@@ -102,13 +102,13 @@
 		(aux_axis_origin 100 100)
 		(grid_origin 100 100)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_00000000_000000a5)
+			(layerselection 0x00000000_00000000_55555555_575555f5)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions yes)
 			(usegerberattributes no)
 			(usegerberadvancedattributes no)
-			(creategerberjobfile no)
+			(creategerberjobfile yes)
 			(dashed_line_dash_ratio 12)
 			(dashed_line_gap_ratio 3)
 			(svgprecision 6)
@@ -133,9 +133,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "./gerber")
 		)
 	)
 	(footprint "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
@@ -156,7 +156,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor2"
+		(property "Value" "MFeet"
 			(at 1 -2.2 0)
 			(layer "F.SilkS")
 			(uuid "ced735f9-7b3f-492b-a852-f8528b12c3ad")
@@ -953,7 +953,7 @@
 				)
 			)
 		)
-		(property "Value" "Switch_Feet"
+		(property "Value" "SwFeet"
 			(at 1 -2.2 0)
 			(layer "F.SilkS")
 			(uuid "3d5e9497-2fb4-4328-91eb-33f364e823e7")
@@ -2161,8 +2161,8 @@
 				)
 			)
 		)
-		(property "Value" "Motor1"
-			(at -0.15 -2.2 0)
+		(property "Value" "MEyes"
+			(at 0.6 -2.3 0)
 			(layer "F.SilkS")
 			(uuid "d4d4c3c6-f061-4396-859a-11847ecb7806")
 			(effects
@@ -2584,7 +2584,7 @@
 				)
 			)
 		)
-		(property "Value" "Switch_Eyes"
+		(property "Value" "SwEyes"
 			(at 1 -2.2 0)
 			(layer "F.SilkS")
 			(uuid "57bf6c98-dc34-4975-908e-24086aa0d86b")
